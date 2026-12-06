@@ -2,21 +2,19 @@
   "name": "@openee-lab/web",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": { "node": ">=24" },
   "scripts": {
-    "dev": "vite --host 0.0.0.0 --port 3000",
+    "dev": "vite",
     "build": "tsc --noEmit && vite build",
-    "preview": "vite preview --host 0.0.0.0 --port 3000",
-    "lint": "tsc --noEmit",
-    "test": "npm run build && node --test tests/browser.test.mjs"
-  },
-  "dependencies": {
-    "katex": "^0.19.1"
+    "preview": "vite preview",
+    "test": "npm run build && node --test tests/random-processes.test.mjs tests/browser.test.mjs"
   },
   "devDependencies": {
-    "@types/katex": "^0.16.8",
     "playwright-core": "1.65.1",
     "typescript": "5.9.3",
     "vite": "8.3.8"
+  },
+  "dependencies": {
+    "katex": "^0.19.1"
   }
 }

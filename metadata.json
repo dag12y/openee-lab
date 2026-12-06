@@ -1,6 +1,0 @@
-{
-  "name": "FOURIER LAB",
-  "description": "Interactive Fourier Series laboratory for electrical engineering students and educators. Understand signals, explore harmonics, and reconstruct waveforms.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

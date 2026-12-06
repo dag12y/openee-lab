@@ -428,10 +428,12 @@ test("invalid: malformed components return diagnostics without throwing", () => 
     [{ amplitudeV: 1, frequencyHz: "1" }],
     [{ amplitudeV: 1 }],
   ]) {
+    // @ts-expect-error Deliberately pass malformed input to test runtime validation.
     const result = ftEngine.validate({ ...base, components }, ftModelRef);
     assert.equal(result.ok, false, `should reject ${String(components)}`);
   }
   for (const grid of [{ sampleRateHz: "8" }, { sampleCount: "8" }, { sampleRateHz: null }, { sampleCount: true }]) {
+    // @ts-expect-error Deliberately pass malformed input to test runtime validation.
     const result = ftEngine.validate({ ...base, components: [{ amplitudeV: 1, frequencyHz: 1 }], ...grid }, ftModelRef);
     assert.equal(result.ok, false);
   }

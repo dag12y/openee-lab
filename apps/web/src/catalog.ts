@@ -1,4 +1,5 @@
 import { mountAmLab } from "./am-lab";
+import { mountFourierLab } from "./fourier-lab";
 import { mountRandomProcessesLab } from "./random-processes-lab";
 
 export type Experiment = {
@@ -9,9 +10,11 @@ export type Experiment = {
 export const experiments: readonly Experiment[] = [
   { slug: "conventional-am", title: "Conventional AM", chapter: "Chapter 2",
     description: "Change carrier and message settings and inspect the sampled waveform and amplitude spectrum.", mount: mountAmLab },
+  { slug: "fourier-series", title: "Fourier series", chapter: "Chapter 1",
+    description: "Explore Fourier coefficients, harmonics, and signal reconstruction.", mount: mountFourierLab },
   ...[
     ["signals", "Signal fundamentals"], ["lti", "LTI systems and convolution"],
-    ["fourier-series", "Fourier series"], ["fourier-transform", "Fourier transform"],
+    ["fourier-transform", "Fourier transform"],
     ["probability", "Probability and random variables"],
     ["random-processes", "Random processes"],
     ["spectral-noise", "Spectral analysis and noise"],

@@ -1,16 +1,8 @@
-
-# Local documentation archives
-openee-stage1-docs.tar.gz
-*-docs.tar.gz
-
-# Dependencies and build output
 node_modules/
-dist/
 build/
-.next/
-
-# Environment and editor files
-.env
-.env.*
-!.env.example
+dist/
+coverage/
 .DS_Store
+*.log
+.env*
+!.env.example

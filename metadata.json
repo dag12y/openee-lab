@@ -1,0 +1,6 @@
+{
+  "name": "NOISELAB",
+  "description": "Interactive Noise Performance of Analog Modulation Systems Simulator based on Chapter 4: Introduction to Communication Systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
